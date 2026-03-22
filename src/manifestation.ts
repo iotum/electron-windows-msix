@@ -97,7 +97,7 @@ export const manifest = async (options: PackagingOptions) => {
     packageBackgroundColor
   } = options.manifestVariables;
   const appName = removeFileExtension(appExecutable);
-  const publisherName = removePublisherPrefix(publisher);
+  const publisherName = publisher;
   const version = ensureWindowsVersion(packageVersion);
   const manifest = template
     .replace(/{{IdentityName}}/g, packageIdentity)
